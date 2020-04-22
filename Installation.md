@@ -2,7 +2,7 @@
 
 ### Using remote bash script
 
-To **install** or **update** lot, you should run the [install script](https://github.com/nvm-sh/nvm/blob/v0.35.3/install.sh). To do that, you may either download and run the script manually, or use the following cURL or Wget command:
+To **install** or **update** lot, you should run the [install script](https://github.com/lot-sh/cli/blob/master/install.sh). To do that, you may either download and run the script manually, or use the following cURL or Wget command:
 
 ```
 $ curl -o- https://github.com/lot-sh/cli/blob/master/install.sh | bash
